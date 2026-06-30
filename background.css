@@ -1,0 +1,24 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    transition:0.5s;
+}
+
+button{
+    width:250px;
+    height:60px;
+    background:black;
+    color:white;
+    border:2px solid black;
+    font-size:22px;
+    cursor:pointer;
+}
+
